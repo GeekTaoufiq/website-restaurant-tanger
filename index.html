@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar Tanja | Moroccan Restaurant in Tangier</title>
+  <meta name="description" content="Dar Tanja — Moroccan & Mediterranean restaurant on the Corniche of Tangier. Tagines, seafood and a sea view.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <div class="loader"><span class="loader-logo">✦ Dar Tanja</span></div>
+  <div class="progress"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo"><span class="logo-mark">✦</span><span data-i18n="brand">Dar Tanja</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html" data-page="home" data-i18n="nav.home">Home</a>
+        <a href="menu.html" data-page="menu" data-i18n="nav.menu">Menu</a>
+        <a href="about.html" data-page="about" data-i18n="nav.about">About</a>
+        <a href="contact.html" data-page="contact" data-i18n="nav.contact">Contact</a>
+        <a href="contact.html#booking" class="btn btn-gold btn-sm" data-i18n="nav.book">Book a table</a>
+      </nav>
+      <div class="nav-tools">
+        <div class="lang"><button data-lang="en">EN</button><button data-lang="fr">FR</button><button data-lang="ar">ع</button></div>
+        <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-bg" data-parallax="0.35">
+      <div class="hero-img" style="background-image:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1920&q=75')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="eyebrow hero-anim" style="--d:.2s" data-i18n="hero.eyebrow"></span>
+      <h1 class="hero-anim" style="--d:.4s" data-i18n="hero.title"></h1>
+      <p class="hero-anim" style="--d:.6s" data-i18n="hero.text"></p>
+      <div class="hero-btns hero-anim" style="--d:.8s">
+        <a href="menu.html" class="btn btn-gold" data-i18n="hero.cta1"></a>
+        <a href="contact.html#booking" class="btn btn-outline" data-i18n="hero.cta2"></a>
+      </div>
+    </div>
+    <a href="#welcome" class="scroll-down"><span data-i18n="hero.scroll"></span><i></i></a>
+  </section>
+
+  <!-- ============ WELCOME ============ -->
+  <section class="section" id="welcome">
+    <div class="container split">
+      <div class="split-media reveal" data-anim="left">
+        <img class="m1" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=75" alt="Restaurant interior">
+        <img class="m2" src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=600&q=75" alt="Moroccan tagine">
+        <div class="exp-badge"><strong>25+</strong><span data-i18n="stats.years"></span></div>
+      </div>
+      <div class="split-text reveal" data-anim="right">
+        <span class="eyebrow" data-i18n="welcome.eyebrow"></span>
+        <h2 data-i18n="welcome.title"></h2>
+        <p class="lead" data-i18n="welcome.text"></p>
+        <a href="about.html" class="btn btn-dark" data-i18n="welcome.btn"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat reveal" style="--d:0s"><strong data-count="25" data-suffix="+">0</strong><span data-i18n="stats.years"></span></div>
+      <div class="stat reveal" style="--d:.1s"><strong data-count="23">0</strong><span data-i18n="stats.dishes"></span></div>
+      <div class="stat reveal" style="--d:.2s"><strong data-count="50" data-suffix="K+">0</strong><span data-i18n="stats.guests"></span></div>
+      <div class="stat reveal" style="--d:.3s"><strong data-count="4.9" data-decimals="1" data-suffix="/5">0</strong><span data-i18n="stats.rating"></span></div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow" data-i18n="feat.eyebrow"></span>
+        <h2 class="section-title" data-i18n="feat.title"></h2>
+      </div>
+      <div class="cards-3">
+        <div class="feature reveal" style="--d:0s">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6c4 0 7 2.5 8.5 4.5L22 9v6l-1.5-1.5C19 15.5 16 18 12 18 5.5 18 2 12 2 12z"/><circle cx="7" cy="11" r=".8" fill="currentColor"/></svg></div>
+          <h3 data-i18n="f1.title"></h3><p data-i18n="f1.text"></p>
+        </div>
+        <div class="feature reveal" style="--d:.15s">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-1 2-4 4-4 7h8c0-3-3-5-4-7z"/><path d="M3 14h18"/><path d="M4 14c0 3.5 3.5 6 8 6s8-2.5 8-6"/><path d="M12 3v1"/></svg></div>
+          <h3 data-i18n="f2.title"></h3><p data-i18n="f2.text"></p>
+        </div>
+        <div class="feature reveal" style="--d:.3s">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="4"/><path d="M12 2v2M4.9 4.9l1.4 1.4M2 12h2M20 12h2M17.7 6.3l1.4-1.4"/><path d="M2 17c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M2 21c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/></svg></div>
+          <h3 data-i18n="f3.title"></h3><p data-i18n="f3.text"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SIGNATURE DISHES ============ -->
+  <section class="section bg-sand">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow" data-i18n="sig.eyebrow"></span>
+        <h2 class="section-title" data-i18n="sig.title"></h2>
+      </div>
+      <div class="dish-grid" id="signatureGrid"></div>
+      <div class="more reveal"><a href="menu.html" class="btn btn-dark" data-i18n="sig.btn"></a></div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow" data-i18n="test.eyebrow"></span>
+        <h2 class="section-title" data-i18n="test.title"></h2>
+      </div>
+      <div class="cards-3">
+        <div class="testi reveal" data-anim="zoom" style="--d:0s">
+          <div class="stars">★★★★★</div><p data-i18n="t1"></p>
+          <div class="who"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt=""><div><strong>Sarah M.</strong><span>London</span></div></div>
+        </div>
+        <div class="testi reveal" data-anim="zoom" style="--d:.15s">
+          <div class="stars">★★★★★</div><p data-i18n="t2"></p>
+          <div class="who"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt=""><div><strong>Jean-Pierre L.</strong><span>Paris</span></div></div>
+        </div>
+        <div class="testi reveal" data-anim="zoom" style="--d:.3s">
+          <div class="stars">★★★★★</div><p data-i18n="t3"></p>
+          <div class="who"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=70" alt=""><div><strong>Fatima Z.</strong><span>Casablanca</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1920&q=75')">
+    <div class="container reveal" data-anim="zoom">
+      <h2 data-i18n="cta.title"></h2>
+      <p data-i18n="cta.text"></p>
+      <a href="contact.html#booking" class="btn btn-gold" data-i18n="cta.btn"></a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-mark">✦</span><span data-i18n="brand">Dar Tanja</span></a>
+        <p data-i18n="footer.desc"></p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.4 2.4 1.9 3.9 4 4.1V11c-1.5 0-2.9-.5-4-1.2V16a6 6 0 1 1-6-6v3.8a2.2 2.2 0 1 0 2.2 2.2V3H16z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4 data-i18n="footer.links"></h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home"></a></li>
+          <li><a href="menu.html" data-i18n="nav.menu"></a></li>
+          <li><a href="about.html" data-i18n="nav.about"></a></li>
+          <li><a href="contact.html" data-i18n="nav.contact"></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.hours"></h4>
+        <ul><li data-i18n="hours.week"></li><li data-i18n="hours.weekend"></li></ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.contact"></h4>
+        <ul>
+          <li data-i18n="address"></li>
+          <li><a href="tel:+212539000000" dir="ltr">+212 5 39 00 00 00</a></li>
+          <li><a href="mailto:contact@dartanja.ma">contact@dartanja.ma</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span class="year"></span> <span data-i18n="brand"></span>. <span data-i18n="footer.rights"></span></div>
+  </footer>
+
+  <a class="wa" href="https://wa.me/212600000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.6-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.6.6-.9 1.4-.9 2.2.1.9.4 1.8 1 2.6 1.1 1.6 2.5 2.9 4.2 3.7.5.2.9.4 1.4.5.6.2 1.1.2 1.7.1.6-.1 1.3-.6 1.6-1.2.2-.4.2-.8.1-1.2l-.4-.1z"/></svg></a>
+  <button class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
